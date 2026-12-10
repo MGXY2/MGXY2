@@ -31,16 +31,36 @@ I believe in learning continuously, writing better code, and improving through e
 
 ## Featured Projects
 
-\<table>   \<tr>     \<td width="50%" valign="top">       \<h3>WutheringWares\</h3>       \<p>A Flutter application project with Android, iOS, web, and desktop platform folders.\</p>       \<p>         \<img src="[https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)" />         \<img src="[https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=flat-square\&logo=dart\&logoColor=white)" />       \</p>       \<a href="[https://github.com/MGXY2/WutheringWares](https://github.com/MGXY2/WutheringWares)">View Repository →\</a>       \<br/>       \<sub>Forked project — original by jvn-tix.\</sub>     \</td>     \<td width="50%" valign="top">       \<h3>Modul5\</h3>       \<p>Programming coursework repository containing Jupyter Notebook and Python files.\</p>       \<p>         \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />         \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)" />       \</p>       \<a href="[https://github.com/MGXY2/Modul5](https://github.com/MGXY2/Modul5)">View Repository →\</a>     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3>Modul-6\</h3>       \<p>Programming coursework and practical exercises.\</p>       \<p>\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />\</p>       \<a href="[https://github.com/MGXY2/Modul-6](https://github.com/MGXY2/Modul-6)">View Repository →\</a>     \</td>     \<td width="50%" valign="top">       \<h3>Modul-3\</h3>       \<p>Programming coursework and notebook-based exercises.\</p>       \<p>\<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)" />\</p>       \<a href="[https://github.com/MGXY2/Modul-3](https://github.com/MGXY2/Modul-3)">View Repository →\</a>     \</td>   \</tr> \</table>
+<p align="center">
+  A selection of my projects and development work.
+</p>
 
----
-
-## Other Repositories
-
-| Repository                                  | Description            |
-| :------------------------------------------ | :--------------------- |
-| [Modul-2](https://github.com/MGXY2/Modul-2) | Programming coursework |
-| [Gslc](https://github.com/MGXY2/Gslc)       | Currently empty        |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>GM 1</h3>
+      <p>Project showcase and development work.</p>
+      <a href="YOUR_GM1_REPOSITORY_URL">View Project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>GM 2</h3>
+      <p>Project showcase and development work.</p>
+      <a href="YOUR_GM2_REPOSITORY_URL">View Project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Anomaly</h3>
+      <p>Project showcase and development work.</p>
+      <a href="YOUR_ANOMALY_REPOSITORY_URL">View Project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Mindscope</h3>
+      <p>Project showcase and development work.</p>
+      <a href="YOUR_MINDSCOPE_REPOSITORY_URL">View Project →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
