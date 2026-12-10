@@ -75,20 +75,6 @@ I believe in learning continuously, writing better code, and improving through e
   <img src="https://skillicons.dev/icons?i=python,dart,flutter,jupyter,git,github,vscode&theme=dark" alt="Technologies and tools" />
 </p>
 
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MGXY2&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MGXY2&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=MGXY2&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
 
 ## Currently
 
