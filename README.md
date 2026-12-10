@@ -33,21 +33,6 @@ I believe in learning continuously, writing better code, and improving through e
 <h2 align="center">Featured Projects</h2>
 
 <table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>GM 1</h3>
-      <a href="https://github.com/MGXY2/GM1">
-        <img src="./assets/gm1.gif" width="100%" alt="GM 1 Gameplay Preview">
-      </a>
-      <p>Explore the project → <a href="https://github.com/MGXY2/GM1">GM 1</a></p>
-    </td>
-    <td width="50%" align="center">
-      <h3>GM 2</h3>
-      <a href="https://github.com/MGXY2/GM2">
-        <img src="./assets/gm2.gif" width="100%" alt="GM 2 Gameplay Preview">
-      </a>
-      <p>Explore the project → <a href="https://github.com/MGXY2/GM2">GM 2</a></p>
-    </td>
   </tr>
   <tr>
     <td width="50%" align="center">
@@ -65,6 +50,21 @@ I believe in learning continuously, writing better code, and improving through e
       <p>Explore the project → <a href="https://github.com/latoiste/Mindscope">Mindscope</a></p>
     </td>
   </tr>
+    <tr>
+    <td width="50%" align="center">
+      <h3>GM 1</h3>
+      <a href="https://github.com/MGXY2/GM1">
+        <img src="./assets/gm1.gif" width="100%" alt="GM 1 Gameplay Preview">
+      </a>
+      <p>Explore the project → <a href="https://github.com/MGXY2/GM1">GM 1</a></p>
+    </td>
+    <td width="50%" align="center">
+      <h3>GM 2</h3>
+      <a href="https://github.com/MGXY2/GM2">
+        <img src="./assets/gm2.gif" width="100%" alt="GM 2 Gameplay Preview">
+      </a>
+      <p>Explore the project → <a href="https://github.com/MGXY2/GM2">GM 2</a></p>
+    </td>
 </table>
 
 ---
