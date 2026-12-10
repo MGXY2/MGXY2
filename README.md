@@ -72,7 +72,7 @@ I believe in learning continuously, writing better code, and improving through e
 ## Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,dart,flutter,jupyter,git,github,vscode&theme=dark" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=python,dart,flutter,jupyter,unity,blender,git,github,vscode&theme=dark" alt="Technologies and tools" />
 </p>
 
 
