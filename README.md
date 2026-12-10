@@ -31,36 +31,9 @@ I believe in learning continuously, writing better code, and improving through e
 
 ## Featured Projects
 
-<p align="center">
-  A selection of my projects and development work.
-</p>
+\<p align="center">   A selection of my projects and development work. \</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>GM 1</h3>
-      <p>Project showcase and development work.</p>
-      <a href="YOUR_GM1_REPOSITORY_URL">View Project →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>GM 2</h3>
-      <p>Project showcase and development work.</p>
-      <a href="YOUR_GM2_REPOSITORY_URL">View Project →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Anomaly</h3>
-      <p>Project showcase and development work.</p>
-      <a href="YOUR_ANOMALY_REPOSITORY_URL">View Project →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Mindscope</h3>
-      <p>Project showcase and development work.</p>
-      <a href="YOUR_MINDSCOPE_REPOSITORY_URL">View Project →</a>
-    </td>
-  </tr>
-</table>
+\<table>   \<tr>     \<td width="50%" valign="top">       \<h3 align="center">GM 1\</h3>       \<a href="[https://github.com/MGXY2/GM1](https://github.com/MGXY2/GM1)">         \<img src="./assets/gm1.gif" width="100%" alt="GM 1 Gameplay" />       \</a>       \<p align="center">         \<a href="[https://github.com/MGXY2/GM1](https://github.com/MGXY2/GM1)">View Repository →\</a>       \</p>     \</td>     \<td width="50%" valign="top">       \<h3 align="center">GM 2\</h3>       \<a href="[https://github.com/MGXY2/GM2](https://github.com/MGXY2/GM2)">         \<img src="./assets/gm2.gif" width="100%" alt="GM 2 Gameplay" />       \</a>       \<p align="center">         \<a href="[https://github.com/MGXY2/GM2](https://github.com/MGXY2/GM2)">View Repository →\</a>       \</p>     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3 align="center">Anomaly\</h3>       \<a href="[https://github.com/MGXY2/Anomal](https://github.com/MGXY2/Anomal)">         \<img src="./assets/anomaly.gif" width="100%" alt="Anomaly Gameplay" />       \</a>       \<p align="center">         \<a href="[https://github.com/MGXY2/Anomal](https://github.com/MGXY2/Anomal)">View Repository →\</a>       \</p>     \</td>     \<td width="50%" valign="top">       \<h3 align="center">Mindscope\</h3>       \<a href="[https://github.com/latoiste/Mindscope](https://github.com/latoiste/Mindscope)">         \<img src="./assets/mindscope.gif" width="100%" alt="Mindscope Gameplay" />       \</a>       \<p align="center">         \<a href="[https://github.com/latoiste/Mindscope](https://github.com/latoiste/Mindscope)">View Repository →\</a>       \</p>     \</td>   \</tr> \</table>
 
 ---
 
