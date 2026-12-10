@@ -1,16 +1,17 @@
+
 # MGXY2 | Developer Portfolio
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Student+%7C+Aspiring+Developer;Learning+by+Building;Turning+Ideas+into+Code](https://readme-typing-svg.demolab.com?font=Inter\&weight=500\&size=22\&duration=3000\&pause=1000\&color=FFFFFF\&center=true\&vCenter=true\&width=500\&lines=Student+%7C+Aspiring+Developer;Learning+by+Building;Turning+Ideas+into+Code)" alt="Typing introduction" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Student+%7C+Aspiring+Developer;Learning+by+Building;Turning+Ideas+into+Code" alt="Typing introduction" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/MGXY2](https://github.com/MGXY2)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-MGXY2-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-MGXY2-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Software%20Development-white?style=flat-square](https://img.shields.io/badge/Focus-Software%20Development-white?style=flat-square)" alt="Focus" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Learning-2ea44f?style=flat-square](https://img.shields.io/badge/Status-Learning-2ea44f?style=flat-square)" alt="Status" />
-\</p>
+<p align="center">
+  <a href="https://github.com/MGXY2">
+    <img src="https://img.shields.io/badge/GitHub-MGXY2-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-white?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Status-Learning-2ea44f?style=flat-square" alt="Status" />
+</p>
 
 ---
 
@@ -28,7 +29,6 @@ I'm currently building my programming foundation through coursework, experimenta
 I believe in learning continuously, writing better code, and improving through experience.
 
 ---
-
 
 <h2 align="center">Featured Projects</h2>
 
@@ -71,20 +71,22 @@ I believe in learning continuously, writing better code, and improving through e
 
 ## Tech Stack & Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,dart,flutter,jupyter,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,dart,flutter,jupyter,git,github,vscode\&theme=dark)" alt="Technologies and tools" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,dart,flutter,jupyter,git,github,vscode&theme=dark" alt="Technologies and tools" />
+</p>
 
 ---
 
 ## GitHub Statistics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=MGXY2&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MGXY2\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MGXY2&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MGXY2\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most used languages" />
-\</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MGXY2&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MGXY2&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=MGXY2&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=MGXY2\&theme=github-dark-blue\&hide_border=true)" alt="GitHub contribution streak" />
-\</p>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=MGXY2&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ---
 
@@ -97,6 +99,6 @@ I believe in learning continuously, writing better code, and improving through e
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Learning, building, and improving — one commit at a time.\</sub>
-\</p>
+<p align="center">
+  <sub>Learning, building, and improving — one commit at a time.</sub>
+</p>
