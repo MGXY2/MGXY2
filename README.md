@@ -36,7 +36,7 @@ I believe in learning continuously, writing better code, and improving through e
   </tr>
   <tr>
     <td width="50%" align="center">
-      <h3>Anomaly</h3>
+      <h3>Fractured Memory</h3>
       <a href="https://github.com/MGXY2/Anomal">
         <img src="./assets/anomaly.gif" width="100%" alt="Anomaly Gameplay Preview">
       </a>
